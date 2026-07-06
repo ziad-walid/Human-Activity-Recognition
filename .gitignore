@@ -1,0 +1,60 @@
+# ---- Dataset ----
+# The dataset is not committed. Run `python scripts/download_dataset.py` to
+# fetch it into ./UCI HAR Dataset/. The optional data/ folder holds a local
+# copy of the zip; both are ignored.
+UCI HAR Dataset/
+data/
+
+# ---- macOS ----
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+profile_default/
+ipython_config.py
+
+# ---- ML artifacts / checkpoints ----
+*.h5
+*.keras
+*.ckpt
+*.pb
+checkpoints/
+logs/
+mlruns/
+wandb/
+saved_models/
+
+# ---- IDE / editors ----
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ---- Misc ----
+*.log
+.cache/
